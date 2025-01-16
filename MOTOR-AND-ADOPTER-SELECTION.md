@@ -1,11 +1,32 @@
-###LEAD SCREW
+### LEAD SCREW
 ||
+|--|
 |mass of the base plate=17600mm^3*1.18=20.768gram|
-|mass of the nylon rod=36.39*1.5=36.39cm^3|
+|mass of the nylon rod=36.39*1.5=36.39 gram|
 |mass of the iron rod=7.8*1.005=7.91 gram|
-|F1=F2=0.5*20.76*9.8=369.21N|
+|F1=F2= 0.5*20.76*9.8=369.21N|
 |F3=0.2*7.91*9.8=15.50N|
 |F1+F2+F3=384.7N|
-|t=F*r|
-|384.7*0.0085=3.27N=3.2|
-|So the suitable|
+|T=F*r|
+|384.7*0.0085=3.27N=3.2N-M|
+|So the suitable Dc motor is 60 RPM|
+### Crank Rocker
+||
+|--|
+|mass of the Bush=1.18*4.52 gram|
+|mass of the crank=2.385*1.18=2.814 gram|
+|mass of the nylon rod=1.5*23.82=35.73gram|
+|mass of the rocker=8.72*1.18=10.28 gram|
+|Total mass is 54.15 gram|
+|force for bush, crank, rocker=90.25N|
+|force for nylon rod=0.2*35.73*9.8=70.03N|
+|Total force=160.28N|
+|Torque=force*r=160.28*0.45=7.212N-M|
+|So the suitable DC motor of is 10 RPM|
+
+### Adopter Calculation
+||
+|--|
+|Power value =2*1.2=12V|
+|Based on the Power value calculation the suitable Adopter is 12V for DC motor|
+|For rack and pinion to run Stepper motor 5V Adopter is  Required| 
