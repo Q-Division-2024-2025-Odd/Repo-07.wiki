@@ -13,20 +13,20 @@
 ### Crank Rocker
 ||
 |--|
-|mass of the Bush=1.18*4.52 gram|
-|mass of the crank=2.385*1.18=2.814 gram|
-|mass of the nylon rod=1.5*23.82=35.73gram|
+|mass of the Bush=1.18* 4.52 gram|
+|mass of the crank=2.385* 1.18=2.814 gram|
+|mass of the nylon rod=1.5* 23.82=35.73gram|
 |mass of the rocker=8.72*1.18=10.28 gram|
 |Total mass is 54.15 gram|
 |force for bush, crank, rocker=90.25N|
-|force for nylon rod=0.2*35.73*9.8=70.03N|
+|force for nylon rod=0.2* 35.73* 9.8=70.03N|
 |Total force=160.28N|
-|Torque=force*r=160.28*0.45=7.212N-M|
+|Torque=force*r= 160.28* 0.45=7.212N-M|
 |So the suitable DC motor of is 10 RPM|
 
 ### Adopter Calculation
 ||
 |--|
-|Power value =2*1.2=12V|
+|Power value =2* 5* 1.2=12V|
 |Based on the Power value calculation the suitable Adopter is 12V for DC motor|
 |For rack and pinion to run Stepper motor 5V Adopter is  Required| 
