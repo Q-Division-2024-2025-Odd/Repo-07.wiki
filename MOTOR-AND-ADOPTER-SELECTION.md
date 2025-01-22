@@ -37,4 +37,8 @@
 |--|
 |Power value =2* 5* 1.2=12V|
 |Based on the Power value calculation the suitable Adopter is 12V for DC motor|
-|For rack and pinion to run Stepper motor 5V Adopter is  Required| 
+|For rack and pinion to run Stepper motor 5V Adopter is  Required|
+|Full load current of DC = 300mA|
+|Total Current = 0.36A|
+|Operating voltage of DC = 12V|
+|We use the Adopter of 12V 0.5A| 
