@@ -23,7 +23,15 @@
 |Total force=160.28N|
 |Torque=force*r= 160.28* 0.45=7.212N-M|
 |So the suitable DC motor of is 10 RPM|
-
+### rack and pinion
+||
+|--|
+|volume=16*1.9*4|
+|mass=1216*1.18=1434.88|
+|v2=4/3*3.14*2.9*2.9=120.183|
+|mass=m1+m2=155.063 gram|
+|force=0.5*155.063*9.8=7619.80N|
+|t=7.61980*0.02=0.15N-m|
 ### Adopter Calculation
 ||
 |--|
